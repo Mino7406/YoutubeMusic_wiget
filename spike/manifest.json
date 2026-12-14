@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YTM Mini Widget (spike)",
+  "version": "0.0.1",
+  "description": "시험용: YouTube Music 창이 가려지면 미니 위젯(Document PiP)을 띄운다.",
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
